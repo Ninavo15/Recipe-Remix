@@ -1,0 +1,8 @@
+streamlit
+pandas
+scikit-learn
+openai
+Pillow
+python-dotenv
+requests
+numpy
